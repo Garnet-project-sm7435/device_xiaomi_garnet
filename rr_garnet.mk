@@ -15,6 +15,11 @@ $(call inherit-product, vendor/rr/config/common_full_phone.mk)
 # Inherit from garnet device
 $(call inherit-product, device/xiaomi/garnet/device.mk)
 
+# Resurrection Remix / ROM Flags
+RR_MAINTAINER := Www.Youkio!!
+TARGET_EXCLUDES_AUDIOFX := false
+TARGET_INCLUDE_LIVE_WALLPAPERS := true
+WITH_GMS := true
 
 PRODUCT_NAME := rr_garnet
 PRODUCT_DEVICE := garnet
